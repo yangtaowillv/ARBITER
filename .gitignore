@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.ckpt
+results/
+checkpoints/
+# 744 MB: distribute through a release asset or model hub, not git
+weights/*.pt
+predictions/metrics/
+predictions/green/

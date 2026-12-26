@@ -2,8 +2,7 @@
 
 <h1>ARBITER: Keep What Persists, Catch What Changes<br>in Longitudinal Radiology Report Generation</h1>
 
-<!-- TODO: replace "#" with the arXiv link once the preprint is online -->
-<a href="#"><img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg?logo=arxiv&logoColor=white" alt="arXiv"></a>
+<a href="https://arxiv.org/abs/2612.34226"><img src="https://img.shields.io/badge/arXiv-2612.34226-b31b1b.svg?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <img src="https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C.svg?logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/Lightning-2.3-792EE5.svg?logo=lightning&logoColor=white" alt="Lightning">
@@ -179,13 +178,15 @@ Stage 1 keeps the checkpoint with the lowest validation loss. Stage 2 evaluates 
 
 If you find ARBITER useful, please cite:
 
-<!-- TODO: fill in the author list and arXiv id once the preprint is online -->
 ```bibtex
-@article{arbiter,
-  title   = {{ARBITER}: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation},
-  author  = {Author list},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@misc{yang2026arbiter,
+  title         = {{ARBITER}: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation},
+  author        = {Tao Yang and Zhenghao Li and Jingjing Wei and Linchao He and Nan Zhou and Yi Zhang and Hu Chen},
+  year          = {2026},
+  eprint        = {2612.34226},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.34226}
 }
 ```
 
